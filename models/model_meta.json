@@ -1,0 +1,18 @@
+{
+  "model_type": "RandomForestRegressor",
+  "feature_order": [
+    "gdp",
+    "family",
+    "health",
+    "freedom",
+    "generosity",
+    "corruption"
+  ],
+  "target": "happiness_score",
+  "metrics": {
+    "MAE": 0.4076369341544574,
+    "RMSE": 0.5219439251645202,
+    "R2": 0.7818074929358367
+  },
+  "random_state": 42
+}
